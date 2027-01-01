@@ -38,3 +38,5 @@ We got our results in single A40.
 
 
 Clarification: We no longer recall with certainty whether the original evaluation script used micro- or macro-averaging to compute F1. It is also possible that we first computed macro-averaged precision and recall separately and then took their harmonic mean to obtain F1. We are currently looking into this. As the paper was published in 2023, recovering and verifying the original evaluation script may take some time. We will update this README as soon as we have further information.
+
+Our preliminary analysis suggests that the F1 scores in Table 4 may have been computed as the harmonic mean of macro-averaged precision and recall. This possibility is consistent with the reported results given the entity distribution in the Webpage test set (LOC: 22, PER: 59, ORG: 67, MISC: 0). However, the original evaluation protocol remains to be verified.
