@@ -35,3 +35,6 @@ For BC5CDR:
 >sh train_bc5cdr.sh
 
 We got our results in single A40.
+
+
+Clarification: We no longer recall with certainty whether the original evaluation script used macro-F1 or micro-F1 for the Webpage results reported in the experiments. We are currently investigating this issue. As the paper was published in 2023, recovering and verifying the original evaluation procedure may take some time. We will update this README as soon as we have further information.
